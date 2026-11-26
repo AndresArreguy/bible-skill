@@ -38,20 +38,20 @@ biblical-connections  ← transversal, estudio devocional
 **Pi**
 
 ```bash
-pi install git:github.com/jony-jaime/biblicOS
+pi install git:github.com/AndresArreguy/biblicOS
 ```
 
 **Claude Code**
 
 ```bash
-/plugin marketplace add jony-jaime/biblicOS
+/plugin marketplace add AndresArreguy/biblicOS
 /plugin install biblicos@biblicos
 ```
 
 **Cualquier harness con el CLI de skills**
 
 ```bash
-npx skills add jony-jaime/biblicOS -g -y
+npx skills add AndresArreguy/biblicOS -g -y
 ```
 
 **Manual**: copiar o enlazar `skills/<nombre>/` dentro de `~/.agents/skills/` (global) o
