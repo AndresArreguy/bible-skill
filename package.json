@@ -16,6 +16,12 @@
     "name": "Andres Arreguy",
     "url": "https://github.com/AndresArreguy"
   },
+  "contributors": [
+    {
+      "name": "Jonatan Jaime",
+      "url": "https://github.com/jony-jaime"
+    }
+  ],
   "repository": {
     "type": "git",
     "url": "git+https://github.com/AndresArreguy/biblicOS.git"

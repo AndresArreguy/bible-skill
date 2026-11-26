@@ -94,6 +94,11 @@ Las skills asumen marco confesional reformado/calvinista e interpretación hist�
 cristocéntrica. Ese marco es explícito en cada skill y no es neutral: si necesitás otra tradición,
 los archivos son texto plano y editables, pero el output cambiará.
 
+## Créditos
+
+- **Andres Arreguy** — autor y mantenedor · [@AndresArreguy](https://github.com/AndresArreguy)
+- **Jonatan Jaime** — contributor y socio · [@jony-jaime](https://github.com/jony-jaime)
+
 ## Licencia
 
 [MIT](LICENSE) © 2026 Andres Arreguy. Las conexiones bíblicas y las fuentes citadas pertenecen a sus
