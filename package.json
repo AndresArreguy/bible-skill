@@ -1,0 +1,28 @@
+{
+  "name": "biblicos",
+  "version": "0.1.0",
+  "description": "Skills de estudio bíblico y preparación de sermones para agentes: exégesis reformada, determinación homilética, auditoría de bosquejos, mejora de argumento y planificación de series.",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "skills",
+    "biblicos",
+    "homiletics",
+    "exegesis",
+    "spanish"
+  ],
+  "files": [
+    "skills/",
+    "scripts/",
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "pi": {
+    "skills": [
+      "./skills"
+    ]
+  },
+  "scripts": {
+    "validate": "python scripts/validate-skills.py"
+  }
+}

@@ -1,144 +1,149 @@
 ---
 name: biblical-connections
 description: >
-  Mapa de conexiones bíblicas para estudio personal y devocional. Usar siempre que el usuario
-  proporcione uno o más versículos y quiera explorar sus conexiones dentro del canon bíblico.
-  Triggers directos: "conexiones de este versículo", "qué otros pasajes se relacionan", "dónde más
-  aparece esto en la Biblia", "qué cumple este texto", "antecedentes de este pasaje", "estudio de
-  conexiones", "mapa bíblico de [pasaje]". También aplicar cuando el usuario comparte una referencia
-  bíblica en un contexto de estudio o devoción personal sin pedir exégesis técnica ni estructura de
-  sermón. Marco confesional reformado. Hermenéutica histórico-redentora.
+  Mapa de conexiones canónicas de un pasaje para estudio personal y devocional: conexiones
+  directas, geográficas y versículos encadenados por tema. Usar cuando el usuario dé uno o más
+  versículos y quiera explorar cómo se relacionan con el resto de la Biblia, aunque no pida
+  exégesis técnica ni sermón. Triggers: "conexiones de este versículo", "qué otros pasajes se
+  relacionan", "dónde más aparece esto", "qué cumple este texto", "antecedentes del pasaje",
+  "mapa bíblico de un pasaje". Marco confesional reformado, lectura histórico-redentora.
+metadata:
+  etapa: transversal
+  produce: mapa-de-conexiones
+  hermanas: sermon-research
+  idioma: es
+  version: 1.0.1
 ---
 
-# Skill: Mapa de Conexiones Bíblicas
+# Mapa de conexiones bíblicas
+
+Dado uno o más versículos, genera un mapa de conexiones canónicas en tres categorías y con
+fuentes citadas. Es una herramienta de estudio y devoción personal, no de preparación de sermón.
+
+## Qué hace y qué no hace
+
+- **Hace**: conexiones directas (profecía-cumplimiento, promesas, tipos, citas, alusiones),
+  conexiones geográficas y cadenas temáticas a través del canon.
+- **No hace**: exégesis técnica (eso es `sermon-research`), estructura homilética ni aplicación
+  para predicar. No da explicaciones teológicas extensas fuera de las tablas.
 
 ## Marco de referencia
 
-- **Versión bíblica por defecto**: RVR1960. Citar en esta versión salvo que el usuario indique otra.
-- **Hermenéutica**: Histórico-redentora / Cristocéntrica. Las conexiones se leen dentro del arco
+- **Versión por defecto**: RVR1960, salvo que el usuario indique otra.
+- **Hermenéutica**: histórico-redentora / cristocéntrica. Las conexiones se leen dentro del arco
   Creación → Caída → Redención → Consumación.
-- **Dirección de las conexiones**: Bidireccional. AT ↔ NT, y también hacia adelante (p.ej. un texto
-  del NT que anticipa imágenes escatológicas recogidas en Apocalipsis).
-- **Fuentes autorizadas**: Solo fuentes protestantes reconocidas (comentarios, concordancias,
-  teologías bíblicas de autores académicos o pastorales de tradición evangélica/reformada).
-- **Restricción crítica**: Las citas deben ser exactas (texto y referencia). Prohibido inventar o
-  parafrasear como si fuera cita. Si hay incertidumbre sobre la exactitud de una cita, omitirla o
-  indicar explícitamente que se cita de memoria y debe verificarse.
+- **Dirección**: bidireccional. AT ↔ NT, y también hacia adelante (un texto del NT que anticipa
+  imágenes escatológicas recogidas en Apocalipsis).
+- **Fuentes autorizadas**: solo fuentes protestantes reconocidas (comentarios, concordancias,
+  teologías bíblicas de tradición evangélica/reformada).
+- **Restricción crítica**: las citas deben ser exactas en texto y referencia. Prohibido inventar
+  o parafrasear como si fuera cita; si hay duda, omitir o marcar que debe verificarse.
 
----
+## PASO 0 — Decidir qué skill corresponde
 
-## Paso 1 — Identificar el pasaje
+Esta skill comparte terreno con `sermon-research` cuando el pedido arranca con un versículo. Antes
+de construir el mapa, decidir en una línea:
 
-Si el usuario proporciona solo un tema o concepto sin referencia, pedir que especifique el texto
-bíblico antes de continuar. El skill opera sobre textos concretos, no sobre temas abstractos
-(para temas, usar el skill `sermon-research`).
+| El pedido es… | Skill |
+|---|---|
+| Explorar conexiones para estudio o devoción personal, leer la Biblia con el canon abierto | **esta skill** |
+| Exégesis, contexto, léxico, preparación de sermón o clase | `sermon-research` |
+| Estructura homilética de un mensaje sobre el pasaje | `homiletic-determination` |
 
-Registrar internamente:
-- Referencia exacta (libro, capítulo, versículo/s)
-- Testamento (AT / NT)
-- Género literario (narrativa, profecía, epístola, sabiduría, apocalíptico, poesía)
-- Personajes, lugares y conceptos teológicos centrales mencionados en el texto
+Si está ambiguo ("quiero ver qué dice este pasaje y con qué se conecta"), preguntar una sola vez:
+"¿es para estudio personal o para preparar un mensaje?". Sin respuesta, hacer el mapa y aclarar al
+inicio que es material devocional, no exégesis.
 
----
+## PASO 1 — Identificar el pasaje
 
-## Paso 2 — Construir el mapa de conexiones
+Si el usuario da solo un tema o concepto sin referencia, pedir el texto concreto antes de
+continuar (para temas abstractos, usar `sermon-research`). Registrar:
 
-Organizar en tres categorías. Para cada categoría, listar de 3 a 6 conexiones según la riqueza
-del texto. No inventar conexiones para completar el número mínimo — es preferible una tabla
-más corta y precisa que una inflada con conexiones forzadas.
+- Referencia exacta (libro, capítulo, versículo/s).
+- Testamento (AT / NT).
+- Género literario (narrativa, profecía, epístola, sabiduría, apocalíptico, poesía).
+- Personajes, lugares y conceptos teológicos centrales del texto.
 
----
+Ante ambigüedad en la referencia (por ejemplo "Salmo 22" sin versículo), trabajar con el
+capítulo completo e indicarlo.
 
-### Categoría 1: Conexiones Directas
+## PASO 2 — Construir el mapa
 
-Incluye:
-- **Profecías y sus cumplimientos** (en cualquier dirección: AT→NT o anticipaciones en NT→AT)
-- **Promesas y su cumplimiento posterior** (o su raíz anterior)
-- **Tipos y antitipos** (personas, objetos, rituales que prefiguran a Cristo u otros
-  elementos del plan redentor)
-- **Citas directas** de un texto en otro lugar del canon
-- **Referencias a personajes** (aparición del mismo personaje en otro pasaje relevante)
-- **Alusiones verificables** (reconocidas por comentaristas de referencia, no especulativas)
+Tres categorías, con **techo de 4 conexiones por categoría** y piso de 2. No inventar conexiones
+para llegar al mínimo: una tabla corta y precisa vale más que una inflada. Si el pasaje no da más
+que dos conexiones sólidas en una categoría, dejarlo en dos y decirlo.
 
-Formato de salida:
+**Regla de jerarquía de evidencia**, para no mezclar certezas: si el NT **cita** el texto del AT,
+esa lectura es normativa y va como conexión fuerte. Si solo hay alusión, va solo con respaldo de un
+comentarista de referencia, marcada como alusión. Lo que no tiene ni cita ni respaldo se omite.
+
+### Categoría 1 — Conexiones directas
+
+Incluye profecías y cumplimientos (en cualquier dirección), promesas y su cumplimiento o raíz,
+tipos y antitipos, citas directas, referencias a personajes y alusiones verificables
+(reconocidas por comentaristas de referencia, no especulativas).
 
 | Conexión | Referencia relacionada | Naturaleza del vínculo | Texto RVR1960 (fragmento) |
 |---|---|---|---|
 | [descripción breve] | [libro cap:vers] | Profecía / Cumplimiento / Tipo / Antitipo / Cita directa / Alusión | [cita exacta, máx. 1–2 versículos] |
 
----
+### Categoría 2 — Conexiones geográficas
 
-### Categoría 2: Conexiones Geográficas
+Cada lugar del pasaje (ciudad, región, montaña, río) con otros eventos bíblicamente
+significativos ocurridos allí. Solo conexiones que aporten sentido teológico o narrativo, no
+menciones incidentales. Ejemplo: si el texto ocurre en el Jordán, vincular con el cruce bajo
+Josué, el bautismo de Jesús y el ministerio de Juan el Bautista.
 
-Identificar cada lugar mencionado en el pasaje (ciudad, región, montaña, río, etc.) y relacionarlo
-con otros **eventos bíblicamente significativos** que ocurren en ese mismo lugar.
-
-Criterio: Solo incluir conexiones geográficas que aporten sentido teológico o narrativo
-(no menciones incidentales). Por ejemplo: si el texto ocurre en el Jordán, vincular con el cruce
-bajo Josué, el bautismo de Jesús, el ministerio de Juan el Bautista.
-
-Si el pasaje no tiene referencia geográfica con relevancia canónica, indicarlo y omitir la tabla.
-
-Formato de salida:
+Si el pasaje no tiene geografía con relevancia canónica, decirlo y omitir la tabla.
 
 | Lugar | Evento relacionado | Referencia | Relevancia para el texto estudiado |
 |---|---|---|---|
-| [nombre del lugar] | [breve descripción del evento] | [libro cap:vers] | [1–2 oraciones] |
+| [nombre] | [breve descripción] | [libro cap:vers] | [1–2 oraciones] |
 
----
+### Categoría 3 — Versículos encadenados (mismo tema)
 
-### Categoría 3: Versículos Encadenados (mismo tema)
-
-Listar pasajes que desarrollen el **mismo concepto teológico central** del texto estudiado.
-La cadena debe mostrar desarrollo progresivo a través del canon: cómo ese concepto aparece
-primero, se desarrolla, y llega a su plenitud.
-
-Ordenar cronológicamente dentro del canon (AT → NT), no por relevancia arbitraria.
-
-Formato de salida:
+Pasajes que desarrollan el **mismo concepto teológico central**, ordenados cronológicamente
+dentro del canon (AT → NT), mostrando desarrollo progresivo hasta su plenitud.
 
 | # | Referencia | Aporte específico al tema | Texto RVR1960 (fragmento) |
 |---|---|---|---|
-| 1 | [libro cap:vers] | [qué añade este texto al concepto] | [cita exacta, máx. 1–2 versículos] |
+| 1 | [libro cap:vers] | [qué añade al concepto] | [cita exacta, máx. 1–2 versículos] |
 
----
+## PASO 3 — Fuentes consultadas
 
-## Paso 3 — Fuentes consultadas
+Al pie, sección **"Fuentes consultadas"** con las obras que fundamentaron las conexiones. Mínimo
+dos, cada una con lo que aportó; si no se usó ninguna fuente externa, decir "sin fuentes externas:
+conexiones verificadas directamente en el texto". Solo fuentes reales; nunca inventar un título.
 
-Al pie del output completo, incluir una sección **"Fuentes consultadas"** con las obras de
-referencia que fundamentaron las conexiones identificadas.
+Referencia habitual: **Beale & Carson** (*Commentary on the NT Use of the OT*) para citas y
+alusiones; **NICNT/NICOT** para conexiones exegéticas; **Matthew Henry** para conexiones
+devocionales; **Calvin** para conexiones teológicas reformadas; **Sproul** (*St. Andrew's
+Expositional Commentary*); **Carson** por libro; **Strong's / Young's** para términos y
+ocurrencias; **Holman / Zondervan Atlas** para geografía; **Goldsworthy** (*According to Plan*)
+para el arco redentor; **Silva** (*NIDNTTE*) para teología del NT.
 
-Listar solo fuentes reales y reconocidas. Nunca inventar una fuente o título.
+> **Fuentes consultadas**:
+> - [Obra, edición] — [qué conexión o categoría sostuvo]
+> - [Obra, edición] — [qué conexión o categoría sostuvo]
 
-Fuentes de referencia habituales para esta tarea:
-- **Beale & Carson**, *Commentary on the NT Use of the OT* — citas y alusiones AT en NT
-- **Commentaries NICNT / NICOT** — conexiones exegéticas en pasajes específicos
-- **Matthew Henry**, *Complete Commentary* — conexiones devocionales amplias
-- **John Calvin**, *Commentaries* — conexiones teológicas reformadas
-- **R.C. Sproul**, *St. Andrew's Expositional Commentary*
-- **D.A. Carson**, comentarios específicos por libro
-- **Strong's / Young's Concordance** — identificación de términos y ocurrencias
-- **Holman Bible Atlas / Zondervan Atlas of the Bible** — conexiones geográficas
-- **Goldsworthy**, *According to Plan* — arco histórico-redentor
-- **Moisés Silva**, *New International Dictionary of NT Theology and Exegesis*
+## Reglas de operación
 
-Formato:
-> **Fuentes consultadas**: [lista separada por comas o en ítems, solo las efectivamente utilizadas]
+- **Exactitud sobre exhaustividad.** Tres conexiones sólidas superan a siete con cuatro
+  especulativas.
+- **Output limpio y tabular.** Un párrafo breve de orientación al inicio si el pasaje lo exige;
+  nada más.
+- **Si el pasaje es muy rico**, dividir por categorías con subtítulos claros, manteniendo el
+  formato tabular.
+- **Idioma español.** Términos griegos/hebreos solo cuando sean directamente relevantes para la
+  conexión, siempre con transliteración.
+- **Incertidumbre visible.** Cita que no se puede confirmar: `[verificar]`. Conexión plausible pero
+  no establecida por el texto ni por un comentarista: no entra.
+- No proponer estructura de sermón ni aplicación homilética.
 
----
+## En el pipeline
 
-## Notas para Claude al usar este skill
-
-- **No proponer estructura de sermón** ni aplicación homiléticas. Este skill es para estudio y
-  devoción personal.
-- **No dar explicaciones teológicas extensas** fuera de las tablas. El output debe ser limpio,
-  tabular y directo. Se puede añadir un párrafo breve de orientación al inicio si el pasaje lo
-  requiere, pero no más.
-- **Priorizar exactitud sobre exhaustividad**. Una tabla con 3 conexiones sólidas es mejor
-  que una con 7 donde 4 son especulativas.
-- **Si el pasaje es muy rico**, se puede dividir el output en secciones por categoría con un
-  subtítulo claro, pero mantener el formato tabular.
-- **Ante ambigüedad en la referencia** (p.ej. "Salmo 22" sin versículo específico), trabajar
-  con el capítulo completo pero indicarlo.
-- **El output es en español**. Términos técnicos en griego/hebreo se incluyen solo cuando son
-  directamente relevantes para entender la conexión (y siempre con transliteración).
+- **Entrada**: una o más referencias bíblicas.
+- **Salida**: mapa de tres categorías + fuentes consultadas.
+- **Relación con otras skills**: es transversal y devocional. Si el usuario quiere exégesis,
+  derivar a `sermon-research`; si quiere predicar, el pipeline arranca en `sermon-research` y sigue
+  con `homiletic-determination`.

@@ -1,0 +1,13 @@
+{
+  "name": "biblicos",
+  "owner": {
+    "name": "jony-jaime"
+  },
+  "plugins": [
+    {
+      "name": "biblicos",
+      "source": "./",
+      "description": "Seis skills para estudio bíblico y preparación de sermones: exégesis reformada, método homilético, auditoría de bosquejos, argumento, series y conexiones canónicas."
+    }
+  ]
+}
