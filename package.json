@@ -16,7 +16,21 @@
     "name": "Andres Arreguy",
     "url": "https://github.com/AndresArreguy"
   },
-  "contributors": [
+  "authors": [
+    {
+      "name": "Andres Arreguy",
+      "url": "https://github.com/AndresArreguy"
+    },
+    {
+      "name": "Jonatan Jaime",
+      "url": "https://github.com/jony-jaime"
+    }
+  ],
+  "maintainers": [
+    {
+      "name": "Andres Arreguy",
+      "url": "https://github.com/AndresArreguy"
+    },
     {
       "name": "Jonatan Jaime",
       "url": "https://github.com/jony-jaime"

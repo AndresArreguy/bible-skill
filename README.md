@@ -97,7 +97,7 @@ los archivos son texto plano y editables, pero el output cambiará.
 ## Créditos
 
 - **Andres Arreguy** — autor y mantenedor · [@AndresArreguy](https://github.com/AndresArreguy)
-- **Jonatan Jaime** — contributor y socio · [@jony-jaime](https://github.com/jony-jaime)
+- **Jonatan Jaime** — autor y mantenedor · [@jony-jaime](https://github.com/jony-jaime)
 
 ## Licencia
 
