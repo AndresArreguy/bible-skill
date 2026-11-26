@@ -13,7 +13,7 @@ metadata:
   siguiente: homiletic-determination
   hermanas: biblical-connections
   idioma: es
-  version: 1.0.1
+  version: 1.0.2
 ---
 
 # Investigación exegética para sermones
@@ -29,6 +29,10 @@ de material.
 - **No hace**: estructura homilética, bosquejo, aplicación pastoral ni ilustraciones. Si el usuario
   pide eso, derivar a `homiletic-determination` (estructura), `outline-doctor` (auditar un
   bosquejo), `text-improver` (argumentos) o `series-architect` (planificar varios mensajes).
+- **Tampoco escribe el sermón.** Si el pedido es "escribime el sermón completo", decilo antes de
+  empezar y ofrecé el pipeline: esta skill produce el informe exegético, no el manuscrito. El
+  sermón lo escribe el predicador; reemplazarlo acá le quita la voz y convierte la exégesis en
+  texto para leer en voz alta.
 
 ## Marco de referencia
 

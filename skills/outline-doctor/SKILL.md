@@ -11,7 +11,7 @@ metadata:
   produce: informe-consistencia
   hermanas: text-improver, sermon-research
   idioma: es
-  version: 1.0.0
+  version: 1.0.1
 ---
 
 # Outline doctor — auditoría de consistencia
@@ -26,6 +26,8 @@ no pueden ser verdad al mismo tiempo.
   respaldo textual, promesas que el pasaje no hace y conexiones cristológicas forzadas.
 - **No hace**: reescribir el bosquejo, proponer argumentos nuevos (`text-improver`), rehacer la
   exégesis (`sermon-research`) ni cambiar el método homilético.
+- **Si el pedido es "escribime el sermón completo", decilo y no lo escribas.** Esta skill audita lo
+  que ya existe; un sermón redactado por ella no fue auditado por nadie.
 
 Si el material es solo una idea o un tema sin estructura, avisar que la auditoría rinde poco y
 pedir al menos los puntos del bosquejo.

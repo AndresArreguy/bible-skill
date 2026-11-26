@@ -11,7 +11,7 @@ metadata:
   produce: propuestas-de-argumento
   hermanas: outline-doctor, sermon-research
   idioma: es
-  version: 1.0.0
+  version: 1.0.1
 ---
 
 # Text improver — robustecer el argumento
@@ -26,6 +26,8 @@ faltan, en el lugar exacto donde faltan.
   canónicos, teológicos, pastorales y apologéticos— con su ubicación en el bosquejo.
 - **No hace**: detectar contradicciones (`outline-doctor`), rehacer la exégesis
   (`sermon-research`) ni escribir el sermón en la voz del predicador.
+- **Si el pedido es "escribime el sermón completo", decilo y no lo escribas.** Devuelve argumentos
+  ubicados y listos para que el predicador los diga con su voz, no párrafos para leer.
 
 ## Insumos
 

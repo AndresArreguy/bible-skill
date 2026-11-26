@@ -11,7 +11,7 @@ metadata:
   produce: arco-de-serie
   hermanas: sermon-research, outline-doctor
   idioma: es
-  version: 1.0.0
+  version: 1.0.1
 ---
 
 # Series architect — arco de una serie
@@ -25,6 +25,8 @@ se pueden reordenar sin que nada se rompa, no hay arco, hay catálogo.
   cada mensaje y los títulos.
 - **No hace**: el informe exegético de cada texto (`sermon-research`), el método homilético de cada
   mensaje (`homiletic-determination`) ni auditarlos (`outline-doctor`).
+- **Tampoco escribe los mensajes.** Si el pedido es escribir los sermones de la serie, decilo: acá
+  se define el arco y la función de cada mensaje, no el texto de cada uno.
 
 ## Insumos
 

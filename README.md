@@ -33,6 +33,17 @@ biblical-connections  ← transversal, estudio devocional
 
 `series-architect` puede ir primero cuando el punto de partida es una serie y no un texto.
 
+## Lo que la suite no hace
+
+**No escribe el sermón.** Ninguna skill redacta el manuscrito: `sermon-research` produce el
+informe exegético, `homiletic-determination` recomienda el método, `outline-doctor` audita,
+`text-improver` aporta argumentos y `series-architect` ordena la serie. El sermón lo escribe el
+predicador, y si le pedís el manuscrito a una skill te lo va a decir (o debería) en vez de
+inventarte una prédica sin voz.
+
+Tampoco elige por vos doctrina, posiciones escatológicas ni aplicación personal: marca debates,
+señala riesgos y devuelve preguntas para que decidas.
+
 ## Instalación
 
 **Pi**

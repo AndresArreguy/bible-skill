@@ -13,7 +13,7 @@ metadata:
   siguiente: outline-doctor
   hermanas: text-improver
   idioma: es
-  version: 1.0.1
+  version: 1.0.2
 ---
 
 # Determinación del método homilético
@@ -27,6 +27,9 @@ la auditoría del resultado, a `outline-doctor`.
 
 - **Hace**: diagnosticar género, arco y forma del texto, y recomendar estructura con razonamiento.
 - **No hace**: armar el bosquejo, escribir el sermón, auditar consistencia ni sostener argumentos.
+- **Si el pedido es "escribime el sermón completo", decilo y no lo escribas.** Esta skill es
+  diagnóstico estructural: devuelve el método con su razonamiento, no el manuscrito. Redactar el
+  sermón acá salta el paso donde el predicador decide qué dice cada punto en su propia voz.
 
 Derivaciones, para que el usuario no pida acá lo que no corresponde:
 
