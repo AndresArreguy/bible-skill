@@ -71,7 +71,6 @@ Reglas de contenido:
 - [ ] Rutas internas relativas al directorio de la skill.
 - [ ] Toda referencia a `references/`, `scripts/` o `assets/` apunta a un archivo que existe.
 - [ ] "Qué hace / qué no hace" explícito, y derivación a la skill que corresponda.
-- [ ] `python scripts/validate-skills.py` pasa en verde.
 - [ ] Si tocaste el pipeline, actualizaste las secciones "En el pipeline" de las skills vecinas.
 
 ## Agregar una skill

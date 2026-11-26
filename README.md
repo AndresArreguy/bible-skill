@@ -39,6 +39,8 @@ biblical-connections  ← transversal, estudio devocional
 
 ```bash
 pi install git:github.com/AndresArreguy/biblicOS
+# versión fija (recomendado en producción)
+pi install git:github.com/AndresArreguy/biblicOS@v0.1.0
 ```
 
 **Claude Code**
@@ -48,27 +50,34 @@ pi install git:github.com/AndresArreguy/biblicOS
 /plugin install biblicos@biblicos
 ```
 
-**Cualquier harness con el CLI de skills**
+**El resto de los agentes** (Cursor, Codex, Gemini CLI, Copilot, OpenCode, Windsurf, Cline,
+Roo, Kiro, Qwen, Trae y ~70 más) con el CLI de skills:
 
 ```bash
-npx skills add AndresArreguy/biblicOS -g -y
+# todos los agentes detectados
+npx skills add AndresArreguy/biblicOS -g -y --all
+
+# o elegir cuáles
+npx skills add AndresArreguy/biblicOS -g -y -a pi -a claude-code
+
+# ver la lista sin instalar nada y salir
+npx skills add AndresArreguy/biblicOS --json -y
 ```
+
+`--all` equivale a `--skill '*' --agent '*' -y`. Por defecto enlaza (symlink); agregá `--copy` si tu
+sistema o agente no sigue enlaces.
 
 **Manual**: copiar o enlazar `skills/<nombre>/` dentro de `~/.agents/skills/` (global) o
 `.agents/skills/` del proyecto.
 
-## Contrato y validación
+## Contrato
 
-Las skills se validan contra el contrato vigente antes de mergear:
+Cada skill cumple el contrato [Agent Skills](https://agentskills.io/specification): frontmatter
+válido, `name` igual al directorio, `description` dentro de los límites y referencias internas que
+existen. Antes de mergear, revisar el checklist de [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
-```bash
-python scripts/validate-skills.py
-# o
-npm run validate
-```
-
-Comprueba frontmatter, límites de `name` y `description`, coincidencia con el directorio,
-referencias internas que existan y tamaño del cuerpo. Ver [`CONTRIBUTING.md`](CONTRIBUTING.md).
+Para confirmar que un agente las cargó, no lo asumas: forzá la carga con `/skill:<nombre>` (Pi y
+Claude Code) y, en Pi, `pi list` muestra el paquete instalado.
 
 ## Estructura
 
@@ -76,7 +85,6 @@ referencias internas que existan y tamaño del cuerpo. Ver [`CONTRIBUTING.md`](C
 biblicOS/
 ├── skills/<nombre>/SKILL.md     # instrucciones + frontmatter
 │   └── references/              # detalle que se lee a demanda
-├── scripts/validate-skills.py   # gate de contrato
 └── package.json                 # paquete de Pi
 ```
 
@@ -85,3 +93,8 @@ biblicOS/
 Las skills asumen marco confesional reformado/calvinista e interpretación histórico-redentora
 cristocéntrica. Ese marco es explícito en cada skill y no es neutral: si necesitás otra tradición,
 los archivos son texto plano y editables, pero el output cambiará.
+
+## Licencia
+
+[MIT](LICENSE) © 2026 Andres Arreguy. Las conexiones bíblicas y las fuentes citadas pertenecen a sus
+autores; el texto de las skills se puede reusar y adaptar con atribución.

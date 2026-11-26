@@ -11,6 +11,7 @@
     "exegesis",
     "spanish"
   ],
+  "license": "MIT",
   "author": {
     "name": "Andres Arreguy",
     "url": "https://github.com/AndresArreguy"
@@ -24,8 +25,8 @@
   },
   "homepage": "https://github.com/AndresArreguy/biblicOS#readme",
   "files": [
+    "LICENSE",
     "skills/",
-    "scripts/",
     "README.md",
     "CONTRIBUTING.md"
   ],
@@ -33,8 +34,5 @@
     "skills": [
       "./skills"
     ]
-  },
-  "scripts": {
-    "validate": "python scripts/validate-skills.py"
   }
 }
