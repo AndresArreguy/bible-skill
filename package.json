@@ -1,6 +1,6 @@
 {
   "name": "biblicos",
-  "version": "0.1.1",
+  "version": "1.0.0",
   "description": "Skills de estudio bíblico y preparación de sermones para agentes: exégesis reformada, determinación homilética, auditoría de bosquejos, mejora de argumento y planificación de series.",
   "type": "module",
   "keywords": [
