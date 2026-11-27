@@ -47,6 +47,7 @@
   "files": [
     "LICENSE",
     "skills/",
+    "assets/",
     "README.md",
     "CONTRIBUTING.md"
   ],
