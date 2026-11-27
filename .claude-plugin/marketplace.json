@@ -1,12 +1,12 @@
 {
-  "name": "biblicos",
+  "name": "bible-skill",
   "description": "Seis skills de estudio bíblico y preparación de sermones para agentes de IA: exégesis reformada, método homilético, auditoría de bosquejos, argumento, series y conexiones canónicas.",
   "owner": {
     "name": "AndresArreguy"
   },
   "plugins": [
     {
-      "name": "biblicos",
+      "name": "bible-skill",
       "source": "./",
       "description": "Seis skills para estudio bíblico y preparación de sermones: exégesis reformada, método homilético, auditoría de bosquejos, argumento, series y conexiones canónicas."
     }

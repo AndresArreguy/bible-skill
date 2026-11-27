@@ -1,4 +1,4 @@
-# biblicOS
+# Bible Skill
 
 Skills para agentes de IA dedicadas al estudio bíblico y a la preparación de sermones, con marco
 confesional reformado y hermenéutica histórico-redentora.
@@ -49,16 +49,19 @@ señala riesgos y devuelve preguntas para que decidas.
 **Pi**
 
 ```bash
-pi install git:github.com/AndresArreguy/biblicOS
+pi install git:github.com/AndresArreguy/bible-skill
 # versión fija (recomendado en producción)
-pi install git:github.com/AndresArreguy/biblicOS@v0.1.0
+pi install git:github.com/AndresArreguy/bible-skill@v2.0.0
 ```
+
+> Los tags `v1.0.0` y anteriores son de antes del rename: instalan un paquete que se
+> reporta como `biblicos`. Para la marca nueva hay que pinear `v2.0.0` o posterior.
 
 **Claude Code**
 
 ```bash
-/plugin marketplace add AndresArreguy/biblicOS
-/plugin install biblicos@biblicos
+/plugin marketplace add AndresArreguy/bible-skill
+/plugin install bible-skill@bible-skill
 ```
 
 **El resto de los agentes** (Cursor, Codex, Gemini CLI, Copilot, OpenCode, Windsurf, Cline,
@@ -66,13 +69,13 @@ Roo, Kiro, Qwen, Trae y ~70 más) con el CLI de skills:
 
 ```bash
 # todos los agentes detectados
-npx skills add AndresArreguy/biblicOS -g -y --all
+npx skills add AndresArreguy/bible-skill -g -y --all
 
 # o elegir cuáles
-npx skills add AndresArreguy/biblicOS -g -y -a pi -a claude-code
+npx skills add AndresArreguy/bible-skill -g -y -a pi -a claude-code
 
 # ver la lista sin instalar nada y salir
-npx skills add AndresArreguy/biblicOS --json -y
+npx skills add AndresArreguy/bible-skill --json -y
 ```
 
 `--all` equivale a `--skill '*' --agent '*' -y`. Por defecto enlaza (symlink); agregá `--copy` si tu
@@ -93,7 +96,7 @@ Claude Code) y, en Pi, `pi list` muestra el paquete instalado.
 ## Estructura
 
 ```
-biblicOS/
+bible-skill/
 ├── skills/<nombre>/SKILL.md     # instrucciones + frontmatter
 │   └── references/              # detalle que se lee a demanda
 └── package.json                 # paquete de Pi
@@ -109,6 +112,8 @@ los archivos son texto plano y editables, pero el output cambiará.
 
 - **Andres Arreguy** — autor y mantenedor · [@AndresArreguy](https://github.com/AndresArreguy)
 - **Jonatan Jaime** — autor y mantenedor · [@jony-jaime](https://github.com/jony-jaime)
+
+Sitio: <https://bible-skill.com>
 
 ## Licencia
 

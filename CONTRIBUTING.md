@@ -1,4 +1,4 @@
-# Contribuir a biblicOS
+# Contribuir a Bible Skill
 
 Cada skill es un directorio con `SKILL.md`. El contrato es el de
 [Agent Skills](https://agentskills.io/specification): si una skill no lo cumple, el harness puede

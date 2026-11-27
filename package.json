@@ -1,12 +1,12 @@
 {
-  "name": "biblicos",
-  "version": "1.0.0",
+  "name": "bible-skill",
+  "version": "2.0.0",
   "description": "Skills de estudio bíblico y preparación de sermones para agentes: exégesis reformada, determinación homilética, auditoría de bosquejos, mejora de argumento y planificación de series.",
   "type": "module",
   "keywords": [
     "pi-package",
     "skills",
-    "biblicos",
+    "bible-skill",
     "homiletics",
     "exegesis",
     "spanish"
@@ -38,12 +38,12 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/AndresArreguy/biblicOS.git"
+    "url": "git+https://github.com/AndresArreguy/bible-skill.git"
   },
   "bugs": {
-    "url": "https://github.com/AndresArreguy/biblicOS/issues"
+    "url": "https://github.com/AndresArreguy/bible-skill/issues"
   },
-  "homepage": "https://github.com/AndresArreguy/biblicOS#readme",
+  "homepage": "https://bible-skill.com",
   "files": [
     "LICENSE",
     "skills/",
