@@ -13,6 +13,8 @@
   <img alt="cero sermones escritos por una máquina" src="https://img.shields.io/badge/sermones%20escritos%20por%20IA-0-f5c84c?style=flat-square&labelColor=0a0a0a">
 </p>
 
+<p align="center"><a href="README.en.md">Read this in English →</a></p>
+
 Skills para agentes de IA dedicadas al estudio bíblico y a la preparación de sermones, con marco
 confesional reformado y hermenéutica histórico-redentora.
 

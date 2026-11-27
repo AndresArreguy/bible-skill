@@ -49,6 +49,7 @@
     "skills/",
     "assets/",
     "README.md",
+    "README.en.md",
     "CONTRIBUTING.md"
   ],
   "pi": {
