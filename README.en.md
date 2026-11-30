@@ -6,10 +6,10 @@
 
 <p align="center">
   <a href="https://bible-skill.com"><img alt="site" src="https://img.shields.io/badge/site-bible--skill.com-f5c84c?style=flat-square&labelColor=0a0a0a"></a>
-  <img alt="six skills" src="https://img.shields.io/badge/skills-6-ededed?style=flat-square&labelColor=0a0a0a">
+  <a href="#catalog"><img alt="six skills" src="https://img.shields.io/badge/skills-6-ededed?style=flat-square&labelColor=0a0a0a"></a>
   <a href="https://agentskills.io/specification"><img alt="Agent Skills contract" src="https://img.shields.io/badge/contract-Agent%20Skills-ededed?style=flat-square&labelColor=0a0a0a"></a>
-  <img alt="version" src="https://img.shields.io/github/v/tag/AndresArreguy/bible-skill?style=flat-square&labelColor=0a0a0a&color=f5c84c">
-  <img alt="MIT license" src="https://img.shields.io/github/license/AndresArreguy/bible-skill?style=flat-square&labelColor=0a0a0a&color=f5c84c">
+  <a href="https://github.com/AndresArreguy/bible-skill/releases"><img alt="version" src="https://img.shields.io/github/v/tag/AndresArreguy/bible-skill?style=flat-square&labelColor=0a0a0a&color=f5c84c&label=version"></a>
+  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/github/license/AndresArreguy/bible-skill?style=flat-square&labelColor=0a0a0a&color=f5c84c&label=license"></a>
   <img alt="zero sermons written by a machine" src="https://img.shields.io/badge/sermons%20written%20by%20AI-0-f5c84c?style=flat-square&labelColor=0a0a0a">
 </p>
 
