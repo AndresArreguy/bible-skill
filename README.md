@@ -61,26 +61,8 @@ señala riesgos y devuelve preguntas para que decidas.
 
 ## Instalación
 
-**Pi**
-
-```bash
-pi install git:github.com/AndresArreguy/bible-skill
-# versión fija (recomendado en producción)
-pi install git:github.com/AndresArreguy/bible-skill@v2.0.0
-```
-
-> Los tags `v1.0.0` y anteriores son de antes del rename: instalan un paquete que se
-> reporta como `biblicos`. Para la marca nueva hay que pinear `v2.0.0` o posterior.
-
-**Claude Code**
-
-```bash
-/plugin marketplace add AndresArreguy/bible-skill
-/plugin install bible-skill@bible-skill
-```
-
-**El resto de los agentes** (Cursor, Codex, Gemini CLI, Copilot, OpenCode, Windsurf, Cline,
-Roo, Kiro, Qwen, Trae y ~70 más) con el CLI de skills:
+**Cualquier agente**, con el CLI de skills (Cursor, Codex, Gemini CLI, Copilot, OpenCode,
+Windsurf, Cline, Roo, Kiro, Qwen, Trae y ~70 más, Pi y Claude Code incluidos):
 
 ```bash
 # todos los agentes detectados
@@ -95,6 +77,24 @@ npx skills add AndresArreguy/bible-skill --json -y
 
 `--all` equivale a `--skill '*' --agent '*' -y`. Por defecto enlaza (symlink); agregá `--copy` si tu
 sistema o agente no sigue enlaces.
+
+**Claude Code**
+
+```bash
+/plugin marketplace add AndresArreguy/bible-skill
+/plugin install bible-skill@bible-skill
+```
+
+**Pi**
+
+```bash
+pi install git:github.com/AndresArreguy/bible-skill
+# versión fija (recomendado en producción)
+pi install git:github.com/AndresArreguy/bible-skill@v2.0.0
+```
+
+> Los tags `v1.0.0` y anteriores son de antes del rename: instalan un paquete que se
+> reporta como `biblicos`. Para la marca nueva hay que pinear `v2.0.0` o posterior.
 
 **Manual**: copiar o enlazar `skills/<nombre>/` dentro de `~/.agents/skills/` (global) o
 `.agents/skills/` del proyecto.
