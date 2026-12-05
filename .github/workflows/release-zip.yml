@@ -1,0 +1,46 @@
+# Arma bible-skill.zip (un ZIP por skill, todos dentro de una carpeta) y lo
+# adjunta al release. claude.ai acepta una skill por ZIP, por eso van anidados.
+#
+# Corre solo al publicar un release. Para un release que ya existe:
+# Actions › "ZIP para claude.ai" › Run workflow, con el tag (ej. v2.0.0).
+name: ZIP para claude.ai
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Tag del release (ej. v2.0.0)
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  zip:
+    runs-on: ubuntu-latest
+    env:
+      TAG: ${{ github.event.release.tag_name || inputs.tag }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ env.TAG }}
+
+      - name: Armar bible-skill.zip
+        run: |
+          mkdir -p out/bible-skill
+          cd skills
+          for d in */; do
+            d="${d%/}"
+            test -f "$d/SKILL.md" || { echo "::error::$d no tiene SKILL.md"; exit 1; }
+            zip -qrX "../out/bible-skill/$d.zip" "$d"
+          done
+          cd ../out
+          zip -qrX bible-skill.zip bible-skill
+          unzip -l bible-skill.zip
+
+      - name: Adjuntar al release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "$TAG" out/bible-skill.zip --clobber
